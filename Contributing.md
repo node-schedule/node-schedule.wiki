@@ -4,6 +4,7 @@
 1. **No `--force` pushes** or modifying the git history in any way
 2. Follow existing code style
 3. Pull requests with tests are much more likely to be accepted
+4. Follow the guidelines below
 
 ## Bugfix or Feature?
 
