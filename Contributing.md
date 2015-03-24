@@ -2,6 +2,24 @@
 
 ## Rules
 
+### Found a bug?
+
+1. **Fork** this repo
+2. Create a new branch from `master` to work in
+3. **Add tests** if needed
+4. Make sure your code **lints** by running `npm run lint`
+5. Make sure your code **passes tests** by running `npm test`
+6. Submit a **pull request** against the `master` branch
+
+### New feature?
+
+1. **Fork** this repo
+2. Create a new branch from `develop` to work in
+3. **Add tests** to as needed
+4. Make sure your code **lints** by running `npm run lint`
+5. Make sure your code **passes tests** by running `npm test`
+6. Submit a **pull request** against the `develop` branch
+
 There are a few basic ground-rules for contributors:
 
 1. **No `--force` pushes** or modifying the Git history in any way.
