@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 ## Rules
 1. **No `--force` pushes** or modifying the git history in any way
 2. Follow existing code style
