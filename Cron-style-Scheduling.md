@@ -29,6 +29,8 @@ var j = schedule.scheduleJob('0 17 ? * 0,4-6', function(){
 });
 ```
 
+Execute a cron job every 5 Minutes = */5 * * * *
+
 ### Unsupported Cron Features
 
 Currently, `W` (nearest weekday), `L` (last day of month/week), and `#` (nth weekday of the month) are not supported. Most other features supported by popular cron implementations should work just fine.
